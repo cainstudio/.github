@@ -20,7 +20,7 @@ CAIN-42 builds governed AI-agent infrastructure: actions are authorized, bounded
 
 **Limits.** These are first signs, not proof. The original improver with double the compute still scores higher, and learned improvers were not clearly better than blind search at finding new improvers. CAIN ran everything itself on one machine; approvals were not independent, and the Grokbot certificates do not cover this work. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
 
-[Results and limits](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/README.md) · [All evidence](https://github.com/cainstudio/cain-42-rsi-x/tree/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning) · [Every number](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/12)
+Results and limits · All evidence · Every number · Pull request with CI
 <!-- RSIX-IMPROVER-2026-12-25:END -->
 
 ## CAIN-42 Open-Core Product Portfolio
@@ -33,10 +33,10 @@ The open-core editions are publicly available through GitHub (source code + inst
 
 | Product | Open Core | Pro / Team (Proposed) | Enterprise (Proposed) | Repository |
 |---|---:|---:|---:|---|
-| Action Gate Core (A75-024) | Free | $49/mo | $499/mo + SSO/audit exports | [cain42-action-gate-core](https://github.com/cainstudio/cain42-action-gate-core) |
-| Containment Core (A75-019/020/062) | Free | $49/mo | $499/mo | [cain42-containment-core](https://github.com/cainstudio/cain42-containment-core) |
-| CredScope Core (A75-021) | Free | $39/mo | $399/mo | [cain42-credscope-core](https://github.com/cainstudio/cain42-credscope-core) |
-| Context Guard Core (A75-014/015/016) | Free | $49/mo | $499/mo | [cain42-context-guard-core](https://github.com/cainstudio/cain42-context-guard-core) |
+| Action Gate Core (A75-024) | Free | $49/mo | $499/mo + SSO/audit exports | cain42-action-gate-core |
+| Containment Core (A75-019/020/062) | Free | $49/mo | $499/mo | cain42-containment-core |
+| CredScope Core (A75-021) | Free | $39/mo | $399/mo | cain42-credscope-core |
+| Context Guard Core (A75-014/015/016) | Free | $49/mo | $499/mo | cain42-context-guard-core |
 | ToolDef Review Core (A75-049) | Free | $39/mo | $399/mo | [cain42-tooldef-review-core](https://github.com/cainstudio/cain42-tooldef-review-core) |
 | Agent Lease Core (A75-027/071) | Free | $39/mo | $399/mo | Repository publication pending |
 | Chat Approval Core (A75-063) | Free | $49/mo | $499/mo | Repository publication pending |
@@ -71,21 +71,21 @@ Proposed engagement range: **$2,500–$7,500 per engagement** (scope, deliverabl
 
 ### Released open-core products (verified)
 
-- [AETHER-33 Core](https://github.com/cainstudio/aether-33-core) — governed agent memory (v0.1.0)
-- [MCPGate Core](https://github.com/cainstudio/cain42-mcpgate-core) — MCP tool-call policy gate (v0.1.0)
+- AETHER-33 Core — governed agent memory (v0.1.0)
+- MCPGate Core — MCP tool-call policy gate (v0.1.0)
 - [Quorum Audit](https://github.com/cainstudio/cain42-quorum-audit) — quorum/approval decisions (v1.0.0)
-- [LeakGuard Core](https://github.com/cainstudio/cain42-leakguard-core) — secret/PII leak scanning (v0.1.0)
-- [CiteGate Core](https://github.com/cainstudio/cain42-citegate-core) — RAG citation/structure gate (v0.1.0)
-- [DriftGuard Core](https://github.com/cainstudio/cain42-driftguard-core) — MCP tool-definition drift detection (v0.1.0)
-- [FairGate Core](https://github.com/cainstudio/cain42-fairgate-core) — EEOC four-fifths bias audit (v0.1.0)
-- [QuorumSeal Core](https://github.com/cainstudio/cain42-quorumseal-core) — multi-party quorum + audit chain (v0.1.0)
-- [LiftGate Core](https://github.com/cainstudio/cain42-liftgate-core) — A/B test decision gate (v0.1.0)
-- [FlowGate Core](https://github.com/cainstudio/cain42-flowgate-core) — agent pipeline DAG validation (v0.1.0)
+- LeakGuard Core — secret/PII leak scanning (v0.1.0)
+- CiteGate Core — RAG citation/structure gate (v0.1.0)
+- DriftGuard Core — MCP tool-definition drift detection (v0.1.0)
+- FairGate Core — EEOC four-fifths bias audit (v0.1.0)
+- QuorumSeal Core — multi-party quorum + audit chain (v0.1.0)
+- LiftGate Core — A/B test decision gate (v0.1.0)
+- FlowGate Core — agent pipeline DAG validation (v0.1.0)
 - [TrustLedger Core](https://github.com/cainstudio/cain42-trustledger-core) — per-agent trust scoring/gating (v0.1.0)
-- [Action Gate Core](https://github.com/cainstudio/cain42-action-gate-core) — coding-agent action gate (v0.1.0)
-- [Containment Core](https://github.com/cainstudio/cain42-containment-core) — containment policy checks (v0.1.0)
-- [CredScope Core](https://github.com/cainstudio/cain42-credscope-core) — credential scope gate (v0.1.0)
-- [Context Guard Core](https://github.com/cainstudio/cain42-context-guard-core) — context integrity/injection gate (v0.1.0)
+- Action Gate Core — coding-agent action gate (v0.1.0)
+- Containment Core — containment policy checks (v0.1.0)
+- CredScope Core — credential scope gate (v0.1.0)
+- Context Guard Core — context integrity/injection gate (v0.1.0)
 - [ToolDef Review Core](https://github.com/cainstudio/cain42-tooldef-review-core) — tool definition risk review (v0.1.0)
 
 ### Main repository
