@@ -1,6 +1,6 @@
 # CAIN-42
 
-CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation.
+CAIN-42 is an AGI research and development platform by FIRME AI Corporation. Since 31 December 2026 we build it as a governed autonomous learning, research, and engineering system; [what is shown so far, and what is missing](https://github.com/cainstudio/cain-42-public-evidence/blob/main/IDENTITY.md). RSI-X is its research engine for recursive self-improvement. AGI: not established. RSI: experimental.
 
 **CAIN-42 is an AGI–RSI research organism on a Byzantine trust fabric.**  
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.**
